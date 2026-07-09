@@ -16,7 +16,107 @@
     "supplier": null,
     "topology": {
         "computes": [],
-        "drawings": [],
+        "drawings": [
+            {
+                "drawing_id": "08470893-01d7-4748-9363-e65b751b9186",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"175\" height=\"40\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#000000\" fill-opacity=\"1.0\">WAN1: 192.168.3.104/30\nLAN: 192.168.0.0/24</text></svg>",
+                "x": 14,
+                "y": -72,
+                "z": 2
+            },
+            {
+                "drawing_id": "9743ff29-7938-49be-a221-a534edea2436",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"159\" height=\"40\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#000000\" fill-opacity=\"1.0\">WAN: 102.68.20.10/30\nLAN: 192.168.2.0/24</text></svg>",
+                "x": 104,
+                "y": 23,
+                "z": 2
+            },
+            {
+                "drawing_id": "fcfacd34-18a7-47cb-9ce8-132f465e2809",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"159\" height=\"40\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#000000\" fill-opacity=\"1.0\">WAN: 102.68.10.10/30\nLAN: 192.168.1.0/24</text></svg>",
+                "x": -350,
+                "y": 4,
+                "z": 2
+            },
+            {
+                "drawing_id": "b2efd05e-6a6b-4a7a-8779-1bad80b3fadb",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"102\" height=\"56\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#000000\" fill-opacity=\"1.0\">Overlay:\n20.20.20.0/30\n20.20.21.0/30</text></svg>",
+                "x": -95,
+                "y": 272,
+                "z": 2
+            },
+            {
+                "drawing_id": "0c6d424b-84ee-40ab-bc3d-10d39d2a7f62",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"39\" height=\"24\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#000000\" fill-opacity=\"1.0\">e0/0</text></svg>",
+                "x": -194,
+                "y": -115,
+                "z": 2
+            },
+            {
+                "drawing_id": "f39b6c48-9fc7-4364-88b9-710d061e8ee6",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"39\" height=\"24\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#000000\" fill-opacity=\"1.0\">e0/1</text></svg>",
+                "x": -302,
+                "y": -150,
+                "z": 2
+            },
+            {
+                "drawing_id": "a426d232-f747-4e5a-9c35-73c793d049d1",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"39\" height=\"24\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#000000\" fill-opacity=\"1.0\">e0/1</text></svg>",
+                "x": -204,
+                "y": 229,
+                "z": 2
+            },
+            {
+                "drawing_id": "16f54924-ea3e-41a8-a71c-af2c1c79d5ff",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"39\" height=\"24\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#000000\" fill-opacity=\"1.0\">e0/1</text></svg>",
+                "x": 14,
+                "y": 218,
+                "z": 2
+            },
+            {
+                "drawing_id": "b96ddbba-83eb-4499-8ede-cf14534b0c2a",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"39\" height=\"24\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#000000\" fill-opacity=\"1.0\">e0/0</text></svg>",
+                "x": -202,
+                "y": 121,
+                "z": 2
+            },
+            {
+                "drawing_id": "4eefe7d1-3908-4599-a335-c60a16eee9fd",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"39\" height=\"24\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#000000\" fill-opacity=\"1.0\">e0/1</text></svg>",
+                "x": 34,
+                "y": 238,
+                "z": 2
+            },
+            {
+                "drawing_id": "76bccc4a-0398-40e1-b823-407f35320866",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"39\" height=\"24\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#000000\" fill-opacity=\"1.0\">e0/0</text></svg>",
+                "x": 6,
+                "y": 124,
+                "z": 2
+            }
+        ],
         "links": [
             {
                 "filters": {},
@@ -346,7 +446,7 @@
         "nodes": [
             {
                 "compute_id": "vm",
-                "console": 5000,
+                "console": 5001,
                 "console_auto_start": false,
                 "console_type": "telnet",
                 "custom_adapters": [],
@@ -416,7 +516,7 @@
             },
             {
                 "compute_id": "vm",
-                "console": 5002,
+                "console": 5003,
                 "console_auto_start": false,
                 "console_type": "telnet",
                 "custom_adapters": [],
@@ -486,7 +586,7 @@
             },
             {
                 "compute_id": "vm",
-                "console": 5004,
+                "console": 5005,
                 "console_auto_start": false,
                 "console_type": "telnet",
                 "custom_adapters": [],
@@ -558,7 +658,7 @@
                 "compute_id": "vm",
                 "console": null,
                 "console_auto_start": false,
-                "console_type": null,
+                "console_type": "none",
                 "custom_adapters": [],
                 "first_port_name": null,
                 "height": 71,
@@ -631,7 +731,7 @@
             },
             {
                 "compute_id": "vm",
-                "console": 5007,
+                "console": 5008,
                 "console_auto_start": false,
                 "console_type": "telnet",
                 "custom_adapters": [],
@@ -671,7 +771,7 @@
             },
             {
                 "compute_id": "vm",
-                "console": 5008,
+                "console": 5009,
                 "console_auto_start": false,
                 "console_type": "telnet",
                 "custom_adapters": [],
@@ -711,7 +811,7 @@
             },
             {
                 "compute_id": "vm",
-                "console": 5009,
+                "console": 5010,
                 "console_auto_start": false,
                 "console_type": "telnet",
                 "custom_adapters": [],
@@ -751,7 +851,7 @@
             },
             {
                 "compute_id": "vm",
-                "console": 5010,
+                "console": 5011,
                 "console_auto_start": false,
                 "console_type": "telnet",
                 "custom_adapters": [],
@@ -780,7 +880,7 @@
             },
             {
                 "compute_id": "vm",
-                "console": 5012,
+                "console": 5013,
                 "console_auto_start": false,
                 "console_type": "telnet",
                 "custom_adapters": [],
@@ -809,7 +909,7 @@
             },
             {
                 "compute_id": "vm",
-                "console": 5014,
+                "console": 5015,
                 "console_auto_start": false,
                 "console_type": "telnet",
                 "custom_adapters": [],
